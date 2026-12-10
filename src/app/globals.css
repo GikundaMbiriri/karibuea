@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --karibu-magenta: #b00058;
+  --karibu-magenta-dark: #8c0046;
+  --karibu-teal: #008cba;
+  --karibu-teal-dark: #006d91;
+  --karibu-teal-deep: #0e6d73;
+  --karibu-teal-light: #4db8d9;
+  --karibu-sky: #367da5;
+  --karibu-sky-muted: #367da5;
+  --karibu-gallery-heading: #8e004a;
+  --karibu-ink: #1a1a1a;
+  --karibu-muted: #5c5c5c;
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-magenta: var(--karibu-magenta);
+  --color-magenta-dark: var(--karibu-magenta-dark);
+  --color-teal: var(--karibu-teal);
+  --color-teal-dark: var(--karibu-teal-dark);
+  --color-teal-deep: var(--karibu-teal-deep);
+  --color-teal-light: var(--karibu-teal-light);
+  --color-sky: var(--karibu-sky);
+  --color-sky-muted: var(--karibu-sky-muted);
+  --color-gallery-heading: var(--karibu-gallery-heading);
+  --color-ink: var(--karibu-ink);
+  --color-muted: var(--karibu-muted);
+  --font-sans: var(--font-pluto-sans);
+  --font-display: var(--font-pluto-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-pluto-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--karibu-magenta);
+  color: white;
+}
